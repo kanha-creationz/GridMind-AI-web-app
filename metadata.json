@@ -1,0 +1,6 @@
+{
+  "name": "GridMind AI",
+  "description": "RE-Aware Personalized Dynamic Pricing & Smart Grid Energy Intelligence Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
